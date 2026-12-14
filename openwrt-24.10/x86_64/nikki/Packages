@@ -1,0 +1,85 @@
+Package: luci-app-nikki
+Version: 1.27.0-r1
+Depends: libc, luci-base, nikki
+Section: luci
+URL: https://github.com/openwrt/luci
+Architecture: all
+Installed-Size: 522240
+Filename: luci-app-nikki_1.27.0-r1_all.ipk
+Size: 137099
+SHA256sum: aa4e9a2d0560f9beb5faccdb179efd56bc0859653da93c6821cc1c0826961158
+Description:  LuCI Support for nikki
+
+Package: luci-i18n-nikki-es
+Version: 26.348.14740~5f3eb64
+Depends: libc, luci-app-nikki
+Section: luci
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-nikki-es_26.348.14740~5f3eb64_all.ipk
+Size: 5364
+SHA256sum: 3a98b54f0779223f05eb53a2774cbbf6cb5e661299c2991a8fd5c28ef738613d
+Description:  Translation for luci-app-nikki - Español (Spanish)
+
+Package: luci-i18n-nikki-ru
+Version: 26.348.14740~5f3eb64
+Depends: libc, luci-app-nikki
+Section: luci
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-nikki-ru_26.348.14740~5f3eb64_all.ipk
+Size: 5878
+SHA256sum: 7f3a4c86b2ead023932905648c0464ab554bf31af4593941a5ac822d9046ed38
+Description:  Translation for luci-app-nikki - Русский (Russian)
+
+Package: luci-i18n-nikki-zh-cn
+Version: 26.348.14740~5f3eb64
+Depends: libc, luci-app-nikki
+Section: luci
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-nikki-zh-cn_26.348.14740~5f3eb64_all.ipk
+Size: 5314
+SHA256sum: ee7df4db36c5e413515eb76aced057e5cbe2e6d47ce90b5a18bcc051e8ee5188
+Description:  Translation for luci-app-nikki - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-nikki-zh-tw
+Version: 26.348.14740~5f3eb64
+Depends: libc, luci-app-nikki
+Section: luci
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-nikki-zh-tw_26.348.14740~5f3eb64_all.ipk
+Size: 5389
+SHA256sum: d8f0ca61a19daa586796cac5272baa6190fcd0eeb51fb39ed840d435a4fe2266
+Description:  Translation for luci-app-nikki - 正體中文 (Traditional Chinese)
+
+Package: mihomo-alpha
+Version: 2026.12.12
+Depends: libc, ca-bundle, ip-full, kmod-inet-diag, kmod-tun
+Conflicts: mihomo-meta
+Provides: mihomo
+Alternatives: 300:/usr/bin/mihomo:/usr/libexec/mihomo
+License: GPL3.0+
+Section: net
+URL: https://wiki.metacubex.one
+Architecture: x86_64
+Installed-Size: 61880320
+Filename: mihomo-alpha_2026.12.12_x86_64.ipk
+Size: 22640709
+SHA256sum: 7b1dabc045c1be11f980552dc694580a1a41fa862551b87410c988f5c2b889e1
+Description:  A rule based proxy in Go.
+
+Package: nikki
+Version: 2026.12.12-r1
+Depends: libc, ca-bundle, curl, yq, firewall4, ip-full, kmod-inet-diag, kmod-nft-socket, kmod-nft-tproxy, kmod-tun, kmod-dummy, mihomo
+License: GPL3.0+
+Section: net
+URL: https://github.com/nikkinikki-org
+Architecture: x86_64
+Installed-Size: 307200
+Filename: nikki_2026.12.12-r1_x86_64.ipk
+Size: 53846
+SHA256sum: d90427a95dee6337db85a4dd0783560271fa1bfa02f056ea663e4132af40c3f7
+Description:  Transparent Proxy with Mihomo on OpenWrt.
+

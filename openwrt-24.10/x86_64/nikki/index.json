@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "architecture": "x86_64",
+  "packages": {
+    "luci-app-nikki": "1.27.0-r1",
+    "luci-i18n-nikki-es": "26.348.14740~5f3eb64",
+    "luci-i18n-nikki-ru": "26.348.14740~5f3eb64",
+    "luci-i18n-nikki-zh-cn": "26.348.14740~5f3eb64",
+    "luci-i18n-nikki-zh-tw": "26.348.14740~5f3eb64",
+    "mihomo-alpha": "2026.12.12",
+    "nikki": "2026.12.12-r1"
+  }
+}

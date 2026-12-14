@@ -1,0 +1,78 @@
+Package: luci-app-nikki
+Version: 1.27.0-r1
+Depends: libc, luci-base, nikki
+Provides: luci-app-nikki-any
+Source: /feed/luci-app-nikki
+Section: luci
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 499537
+Description: LuCI Support for nikki
+
+Package: luci-i18n-nikki-es
+Version: 26.348.14740~5f3eb64
+Depends: libc, luci-app-nikki
+Provides: luci-i18n-nikki-es-any
+Source: /feed/luci-app-nikki
+Section: luci
+Architecture: all
+Installed-Size: 9273
+Description: Translation for luci-app-nikki - Español (Spanish)
+
+Package: luci-i18n-nikki-ru
+Version: 26.348.14740~5f3eb64
+Depends: libc, luci-app-nikki
+Provides: luci-i18n-nikki-ru-any
+Source: /feed/luci-app-nikki
+Section: luci
+Architecture: all
+Installed-Size: 12279
+Description: Translation for luci-app-nikki - Русский (Russian)
+
+Package: luci-i18n-nikki-zh-cn
+Version: 26.348.14740~5f3eb64
+Depends: libc, luci-app-nikki
+Provides: luci-i18n-nikki-zh-cn-any
+Source: /feed/luci-app-nikki
+Section: luci
+Architecture: all
+Installed-Size: 8201
+Description: Translation for luci-app-nikki - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-nikki-zh-tw
+Version: 26.348.14740~5f3eb64
+Depends: libc, luci-app-nikki
+Provides: luci-i18n-nikki-zh-tw-any
+Source: /feed/luci-app-nikki
+Section: luci
+Architecture: all
+Installed-Size: 8346
+Description: Translation for luci-app-nikki - 正體中文 (Traditional Chinese)
+
+Package: mihomo-alpha
+Version: 2026.12.12
+Depends: ca-bundle, ip-full, kmod-inet-diag, kmod-tun, libc
+Provides: mihomo=2026.12.12, mihomo-alpha-any
+Source: /feed/mihomo-alpha
+License: GPL3.0+
+Section: net
+URL: https://wiki.metacubex.one
+Maintainer: Joseph Mory <morytyann@gmail.com>
+Architecture: aarch64_generic
+Installed-Size: 57143728
+Description: A rule based proxy in Go.
+
+Package: nikki
+Version: 2026.12.12-r1
+Depends: ca-bundle, curl, firewall4, ip-full, kmod-dummy, kmod-inet-diag, kmod-nft-socket, kmod-nft-tproxy, kmod-tun, libc, mihomo, yq
+Provides: nikki-any
+Source: /feed/nikki
+License: GPL3.0+
+Section: net
+URL: https://github.com/nikkinikki-org
+Maintainer: Joseph Mory <morytyann@gmail.com>
+Architecture: aarch64_generic
+Installed-Size: 281595
+Description: Transparent Proxy with Mihomo on OpenWrt.
+

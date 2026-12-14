@@ -1,0 +1,109 @@
+Package: luci-app-nikki
+Version: 1.27.0-r1
+Depends: libc, luci-base, nikki
+Source: /feed/luci-app-nikki
+SourceName: luci-app-nikki
+Section: luci
+SourceDateEpoch: 1797221140
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 522240
+Filename: luci-app-nikki_1.27.0-r1_all.ipk
+Size: 137099
+SHA256sum: aa4e9a2d0560f9beb5faccdb179efd56bc0859653da93c6821cc1c0826961158
+Description:  LuCI Support for nikki
+
+Package: luci-i18n-nikki-es
+Version: 26.348.14740~5f3eb64
+Depends: libc, luci-app-nikki
+Source: /feed/luci-app-nikki
+SourceName: luci-app-nikki
+Section: luci
+SourceDateEpoch: 1797221140
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-nikki-es_26.348.14740~5f3eb64_all.ipk
+Size: 5364
+SHA256sum: 3a98b54f0779223f05eb53a2774cbbf6cb5e661299c2991a8fd5c28ef738613d
+Description:  Translation for luci-app-nikki - Español (Spanish)
+
+Package: luci-i18n-nikki-ru
+Version: 26.348.14740~5f3eb64
+Depends: libc, luci-app-nikki
+Source: /feed/luci-app-nikki
+SourceName: luci-app-nikki
+Section: luci
+SourceDateEpoch: 1797221140
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-nikki-ru_26.348.14740~5f3eb64_all.ipk
+Size: 5878
+SHA256sum: 7f3a4c86b2ead023932905648c0464ab554bf31af4593941a5ac822d9046ed38
+Description:  Translation for luci-app-nikki - Русский (Russian)
+
+Package: luci-i18n-nikki-zh-cn
+Version: 26.348.14740~5f3eb64
+Depends: libc, luci-app-nikki
+Source: /feed/luci-app-nikki
+SourceName: luci-app-nikki
+Section: luci
+SourceDateEpoch: 1797221140
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-nikki-zh-cn_26.348.14740~5f3eb64_all.ipk
+Size: 5314
+SHA256sum: ee7df4db36c5e413515eb76aced057e5cbe2e6d47ce90b5a18bcc051e8ee5188
+Description:  Translation for luci-app-nikki - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-nikki-zh-tw
+Version: 26.348.14740~5f3eb64
+Depends: libc, luci-app-nikki
+Source: /feed/luci-app-nikki
+SourceName: luci-app-nikki
+Section: luci
+SourceDateEpoch: 1797221140
+Architecture: all
+Installed-Size: 20480
+Filename: luci-i18n-nikki-zh-tw_26.348.14740~5f3eb64_all.ipk
+Size: 5389
+SHA256sum: d8f0ca61a19daa586796cac5272baa6190fcd0eeb51fb39ed840d435a4fe2266
+Description:  Translation for luci-app-nikki - 正體中文 (Traditional Chinese)
+
+Package: mihomo-alpha
+Version: 2026.12.12
+Depends: libc, ca-bundle, ip-full, kmod-inet-diag, kmod-tun
+Conflicts: mihomo-meta
+Provides: mihomo
+Alternatives: 300:/usr/bin/mihomo:/usr/libexec/mihomo
+Source: /feed/mihomo-alpha
+SourceName: mihomo-alpha
+License: GPL3.0+
+Section: net
+SourceDateEpoch: 1797221140
+URL: https://wiki.metacubex.one
+Maintainer: Joseph Mory <morytyann@gmail.com>
+Architecture: aarch64_generic
+Installed-Size: 57180160
+Filename: mihomo-alpha_2026.12.12_aarch64_generic.ipk
+Size: 20561105
+SHA256sum: 54226c8435c9711bb893127bd0b47bb7d24ac3df69a8de0aca316872ec3f956e
+Description:  A rule based proxy in Go.
+
+Package: nikki
+Version: 2026.12.12-r1
+Depends: libc, ca-bundle, curl, yq, firewall4, ip-full, kmod-inet-diag, kmod-nft-socket, kmod-nft-tproxy, kmod-tun, kmod-dummy, mihomo
+Source: /feed/nikki
+SourceName: nikki
+License: GPL3.0+
+Section: net
+SourceDateEpoch: 1797221140
+URL: https://github.com/nikkinikki-org
+Maintainer: Joseph Mory <morytyann@gmail.com>
+Architecture: aarch64_generic
+Installed-Size: 307200
+Filename: nikki_2026.12.12-r1_aarch64_generic.ipk
+Size: 53854
+SHA256sum: 55cda31f5feb980f10e289af7f4be242136666b9f0ad760d5ce68abc5f4ec5c9
+Description:  Transparent Proxy with Mihomo on OpenWrt.
+
